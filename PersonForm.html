@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Employee Record</title>
+</head>
+<body bgcolor="beige">
+  <h2>Employee Registration Form</h2>
+  <form action="/insertOne" method="POST">
+    Name: <input type="text" name="name" required /><br /><br />
+    Age: <input type="number" name="age" required /><br /><br />
+    Gender:
+    <input type="radio" name="gender" value="Male" required /> Male
+    <input type="radio" name="gender" value="Female" /> Female<br /><br />
+    Salary: <input type="number" name="salary" required /><br /><br />
+    <input type="submit" value="Add Employee" />
+  </form>
+</body>
+</html>

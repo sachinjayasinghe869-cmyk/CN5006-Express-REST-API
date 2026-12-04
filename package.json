@@ -1,0 +1,13 @@
+{
+  "name": "cn5006-express-rest-api",
+  "version": "1.0.0",
+  "description": "CN5006 Express.js REST API with MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}
